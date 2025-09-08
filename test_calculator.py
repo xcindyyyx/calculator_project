@@ -21,3 +21,5 @@ def test_multiply():
 def test_divide():
     assert divide(10, 2) == 5
     assert divide(12, 2) == 6
+    with pytest.raises(ValueError):
+        divide(20, 0)

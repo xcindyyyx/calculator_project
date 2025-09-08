@@ -1,7 +1,7 @@
 from calculator import add, subtract, multiply, divide
 import pyfiglet
 
-result = pyfiglet.figlet_format("Calculator", font = "bulbhead")
+result = pyfiglet.figlet_format("Calculator", font = "bulbhead" )
 print(result)
 
 print("2 + 3 =", add(2,3))          # Output: 5
